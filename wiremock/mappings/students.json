@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "url": "/api/students" },
+  "response": {
+    "status": 200,
+    "headers": { "content-type": "application/json" },
+    "json": { "items": [{ "id": "S-1001", "name": "Jordan Taylor", "status": "Active" }, { "id": "S-1002", "name": "Casey Morgan", "status": "Pending" }] }
+  }
+}

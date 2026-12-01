@@ -1,0 +1,30 @@
+{% extends "layouts/dlac-layout-1.njk" %}
+
+{% block pageContent %}
+    <div class="dlac-app-layout">
+        {% include "components/top-navigation.njk" %}
+
+        <div class="dlac-app-container">
+            {% include "components/left-navigation.njk" %}
+
+            <div class="dlac-page-content">
+                {% if banner %}
+                    {% include "components/page-banner.njk" %}
+                {% endif %}
+
+                <div class="dlac-page-heading">
+                    {% block pageHeading %}
+                        <div class="page-heading">
+                            <h1 class="govuk-heading-xl">{{ pageTitle }}</h1>
+                            {% if pageDescription %}<p class="lead">{{ pageDescription }}</p>{% endif %}
+                        </div>
+                    {% endblock %}
+                </div>
+
+                <section class="dlac-page-body">
+                    {% block pageBody %}{% endblock %}
+                </section>
+            </div>
+        </div>
+    </div>
+{% endblock %}

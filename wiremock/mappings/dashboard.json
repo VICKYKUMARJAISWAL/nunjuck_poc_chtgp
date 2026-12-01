@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "url": "/api/dashboard" },
+  "response": {
+    "status": 200,
+    "headers": { "content-type": "application/json" },
+    "json": { "openTasks": 12, "newUpdates": 4, "availability": 98 }
+  }
+}

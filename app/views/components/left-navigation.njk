@@ -1,0 +1,17 @@
+{% if sideNavigation and sideNavigation.length %}
+    <aside class="dlac-side-navigation" aria-label="Section navigation">
+        <nav aria-label="Section navigation links">
+            <ul class="govuk-list dlac-side-navigation__list">
+                {% for item in sideNavigation %}
+                    <li>
+                        <a href="{{ item.href }}"
+                           class="dlac-side-navigation__link{% if item.id == activeSideId %} is-active{% endif %}"
+                           {% if item.id == activeSideId %}aria-current="page"{% endif %}>
+                            {{ item.label }}
+                        </a>
+                    </li>
+                {% endfor %}
+            </ul>
+        </nav>
+    </aside>
+{% endif %}

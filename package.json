@@ -1,0 +1,44 @@
+{
+  "name": "role-based-govuk-nunjucks-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable two-layout Express, TypeScript and Nunjucks application with role-based navigation",
+  "scripts": {
+    "dev": "node -r ./scripts/tsx-windows-shim.cjs ./node_modules/tsx/dist/cli.mjs watch app/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "wiremock": "node wiremock/server.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "scss": "sass --load-path=node_modules --watch assets/scss/styles.scss:app/public/css/styles.css",
+    "start": "tsx app/server.ts",
+    "start:dev": "nodemon --watch app --ext ts,njk,scss --exec tsx app/server.ts",
+    "start:debug": "node --inspect=9229 --import tsx app/server.ts"
+  },
+  "dependencies": {
+    "@dwp/dwp-frontend": "^5.1.1",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "govuk-frontend": "^6.6.0",
+    "helmet": "^8.0.0",
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.0",
+    "@types/express-session": "^1.18.1",
+    "@types/node": "^22.10.2",
+    "@types/nunjucks": "^3.2.6",
+    "@types/supertest": "^6.0.2",
+    "chokidar": "^3.6.0",
+    "eslint": "^10.16.0",
+    "nodemon": "^3.1.14",
+    "sass": "^1.108.2",
+    "supertest": "^7.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^2.1.8"
+  }
+}

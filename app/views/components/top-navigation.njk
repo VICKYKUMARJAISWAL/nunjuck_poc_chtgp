@@ -1,0 +1,7 @@
+<nav class="top-nav" aria-label="Main navigation">
+  <div class="top-nav-inner">
+    {% for item in topNavigation %}
+      <a href="{{ item.href }}" class="{% if item.id == activeTopId %}active{% endif %}" {% if item.id == activeTopId %}aria-current="page"{% endif %}>{{ item.label }}</a>
+    {% endfor %}
+  </div>
+</nav>

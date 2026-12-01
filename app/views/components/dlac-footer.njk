@@ -1,0 +1,26 @@
+
+{% from "internal-service-footer/macro.njk" import dwpFooter %}
+
+{{ dwpFooter({
+    meta: {
+        visuallyHiddenTitle: "About this website",
+        items: [
+            {
+                href: "/accessibility",
+                text: "Accessibility"
+            },
+            {
+                href: "/privacy",
+                text: "Privacy"
+            },
+            {
+                href: "/cookies",
+                text: "Cookies"
+            },
+            {
+                href: "/contact",
+                text: "Contact us"
+            }
+        ]
+    }
+}) }}

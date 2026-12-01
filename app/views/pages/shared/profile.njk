@@ -1,0 +1,2 @@
+{% extends "layouts/dlac-layout-2.njk" %}
+{% block pageBody %}<section class="content-card"><h2>Personal details</h2><dl class="details-list"><div><dt>Name</dt><dd>{{ currentUser.name }}</dd></div><div><dt>Email</dt><dd>{{ currentUser.email }}</dd></div><div><dt>Role</dt><dd>{{ currentUser.role | capitalize }}</dd></div></dl></section>{% endblock %}

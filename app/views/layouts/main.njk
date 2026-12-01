@@ -1,0 +1,16 @@
+{% extends "govuk/template.njk" %}
+
+{% block pageTitle %}{{ pageTitle | default("DLAC - Digital Learning and Administration Centre") }}{% endblock %}
+
+{% block head %}
+    {{ super() }}
+    <link rel="stylesheet" href="/public/css/styles.css">
+{% endblock %}
+
+{% block header %}
+    {% include "components/dlac-header.njk" %}
+{% endblock %}
+
+{% block footer %}
+    {% include "components/dlac-footer.njk" %}
+{% endblock %}
